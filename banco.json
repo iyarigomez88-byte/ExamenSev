@@ -1,0 +1,146 @@
+[
+  {
+    "id": "M1",
+    "tema": "Porcentajes",
+    "pregunta": "Una mochila de $240 tiene 25 % de descuento. ¿Cuánto pagas?",
+    "correcta": "$180",
+    "opciones": [
+      {
+        "texto": "$180",
+        "tipo": null
+      },
+      {
+        "texto": "$60",
+        "tipo": "Solo descuento"
+      },
+      {
+        "texto": "$215",
+        "tipo": "Resta directa"
+      },
+      {
+        "texto": "$300",
+        "tipo": "Recargo"
+      }
+    ]
+  },
+  {
+    "id": "M2",
+    "tema": "Operaciones",
+    "pregunta": "¿Cuánto es 12 + 6 × 3?",
+    "correcta": "30",
+    "opciones": [
+      {
+        "texto": "30",
+        "tipo": null
+      },
+      {
+        "texto": "54",
+        "tipo": "Orden de operaciones"
+      },
+      {
+        "texto": "21",
+        "tipo": "Suma todos"
+      },
+      {
+        "texto": "18",
+        "tipo": "Omite término"
+      }
+    ]
+  },
+  {
+    "id": "M3",
+    "tema": "Fracciones",
+    "pregunta": "¿Cuánto es 1/2 + 1/4?",
+    "correcta": "3/4",
+    "opciones": [
+      {
+        "texto": "3/4",
+        "tipo": null
+      },
+      {
+        "texto": "2/6",
+        "tipo": "Suma denominadores"
+      },
+      {
+        "texto": "2/4",
+        "tipo": "Sin equivalencia"
+      },
+      {
+        "texto": "1/8",
+        "tipo": "Multiplica"
+      }
+    ]
+  },
+  {
+    "id": "M4",
+    "tema": "Geometría",
+    "pregunta": "Un rectángulo mide 8 cm por 3 cm. ¿Cuál es su área en cm²?",
+    "correcta": "24",
+    "opciones": [
+      {
+        "texto": "24",
+        "tipo": null
+      },
+      {
+        "texto": "22",
+        "tipo": "Perímetro"
+      },
+      {
+        "texto": "11",
+        "tipo": "Suma lados"
+      },
+      {
+        "texto": "5",
+        "tipo": "Resta lados"
+      }
+    ]
+  },
+  {
+    "id": "M5",
+    "tema": "Medidas",
+    "pregunta": "¿Cuántos centímetros hay en 2.5 metros?",
+    "correcta": "250",
+    "opciones": [
+      {
+        "texto": "250",
+        "tipo": null
+      },
+      {
+        "texto": "25",
+        "tipo": "Factor 10"
+      },
+      {
+        "texto": "2500",
+        "tipo": "Milímetros"
+      },
+      {
+        "texto": "0.025",
+        "tipo": "Conversión inversa"
+      }
+    ]
+  },
+  {
+    "id": "M6",
+    "tema": "Porcentajes",
+    "pregunta": "En un grupo de 40, el 20 % usa lentes. ¿Cuántos usan lentes?",
+    "correcta": "8",
+    "opciones": [
+      {
+        "texto": "8",
+        "tipo": null
+      },
+      {
+        "texto": "32",
+        "tipo": "Complemento"
+      },
+      {
+        "texto": "20",
+        "tipo": "Confunde tasa y cantidad"
+      },
+      {
+        "texto": "2",
+        "tipo": "Divide entre 20"
+      }
+    ]
+  }
+]

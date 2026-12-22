@@ -1,0 +1,10 @@
+*/
+*.tmp
+*.json
+!banco.json
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.csv
+*.xlsx

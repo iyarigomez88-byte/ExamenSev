@@ -1,0 +1,7 @@
+reportlab
+qrcode
+pillow
+numpy
+opencv-python-headless
+pypdfium2
+customtkinter>=5.2
